@@ -99,4 +99,4 @@ This project is private.
 🎉 *Create, Customize & Share with Ease* 🎉
 
 ## Author: 
-Developed By : Lathiya Harshal .
+Developed By : Lathiya Harshal
